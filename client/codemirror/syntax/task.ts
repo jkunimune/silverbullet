@@ -28,7 +28,7 @@ class CheckboxWidget extends WidgetType {
   }
 
   toDOM(): HTMLElement {
-    const wrap = document.createElement("span");
+    const wrap = document.createElement("label");
     wrap.classList.add("sb-checkbox");
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
